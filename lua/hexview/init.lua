@@ -701,6 +701,14 @@ function M.disable()
 	print("HexView: RAW mode.")
 end
 
+function M.toggle()
+	if vim.b.hex_raw then
+		M.disable()
+	else
+		M.enable()
+	end
+end
+
 function M.save()
 	local name = vim.api.nvim_buf_get_name(0)
 	if name == "" then

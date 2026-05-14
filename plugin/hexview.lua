@@ -13,3 +13,8 @@ end, {})
 vim.api.nvim_create_user_command("UnHex", function()
 	require("hexview").disable()
 end, {})
+
+vim.api.nvim_create_user_command("HexToggle", function()
+	require("hexview").toggle()
+end, {})
+
